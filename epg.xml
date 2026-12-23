@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="OneSportsAutoEPG">
+  <channel id="OneSportsHD.ph">
+    <display-name lang="en">One Sports HD</display-name>
+  </channel>
+  <programme start="20261222050000 +0800" stop="20261222080000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Replays (UAAP / PVL) / Starting Lineup</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222123000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">LIVE NBA Games / Playoffs / College Replays</title>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222153000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Delayed International Leagues (Japan B.League / EuroLeague)</title>
+  </programme>
+  <programme start="20261222153000 +0800" stop="20261222183000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">The Bounce / PVL / UAAP Replays</title>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Starting Lineup</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222220000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Primetime LIVE Games (PBA / PVL / UAAP)</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261223050000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Late Night Replays</title>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223080000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Replays (UAAP / PVL) / Starting Lineup</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223123000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">LIVE NBA Games / Playoffs / College Replays</title>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223153000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Delayed International Leagues (Japan B.League / EuroLeague)</title>
+  </programme>
+  <programme start="20261223153000 +0800" stop="20261223183000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">The Bounce / PVL / UAAP Replays</title>
+  </programme>
+  <programme start="20261223183000 +0800" stop="20261223190000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Starting Lineup</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223220000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Primetime LIVE Games (PBA / PVL / UAAP)</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261224050000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Late Night Replays</title>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224080000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Replays (UAAP / PVL) / Starting Lineup</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224123000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">LIVE NBA Games / Playoffs / College Replays</title>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224153000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Delayed International Leagues (Japan B.League / EuroLeague)</title>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224183000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">The Bounce / PVL / UAAP Replays</title>
+  </programme>
+  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Starting Lineup</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224220000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Primetime LIVE Games (PBA / PVL / UAAP)</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261225050000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Late Night Replays</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225080000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Replays (UAAP / PVL) / Starting Lineup</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225123000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">LIVE NBA Games / Playoffs / College Replays</title>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225153000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Delayed International Leagues (Japan B.League / EuroLeague)</title>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225183000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">The Bounce / PVL / UAAP Replays</title>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Starting Lineup</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225220000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Primetime LIVE Games (PBA / PVL / UAAP / ONE Friday Fights)</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261226050000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Late Night Replays</title>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226060000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Morning Replays</title>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226100000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Sabong TV / Agri TV / Bakbakan Na!</title>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226153000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">College Sports / ONE Weekly / Tournament Replays</title>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226220000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">LIVE Double-Headers (PVL / UAAP / PBA)</title>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261227050000 +0800" channel="OneSportsHD.ph">
+    <title lang="en">Late Night Replays</title>
+  </programme>
+</tv>
